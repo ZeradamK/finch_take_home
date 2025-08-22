@@ -1,0 +1,15 @@
+{
+	"name": "finch-monorepo",
+	"private": true,
+	"workspaces": ["apps/web"],
+	"scripts": {
+		"dev": "concurrently \"cd apps/api && uvicorn app:app --reload --port 8000\" \"cd apps/web && npm run dev\""
+	},
+	"devDependencies": {
+		"concurrently": "8.2.2"
+	}
+}
+
+
+
+
